@@ -4,9 +4,9 @@
 
 
 
-# Title of my document
-## Sub-title
-### Here is my documentation
+# How to activate your phone
+## Four steps to activating your phone
+### In this guide you will find out the four easy steps to activate your phone.
 
 | column 1 | column 2 | column 3 |
 --- | --- | --- 
