@@ -20,8 +20,9 @@
 
 
 <div align="left">
-     <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
-     <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+     <a href="https://youtu.be/nGMt8EXuuPk">
+     <img src="https://i9.ytimg.com/vi/nGMt8EXuuPk/mq1.jpg?sqp=CKSOt4gG&rs=AOn4CLDT5Rk48lqSZk3CKyWAe8oZuSJRfQ">
+
   </a>
 </div>
 
