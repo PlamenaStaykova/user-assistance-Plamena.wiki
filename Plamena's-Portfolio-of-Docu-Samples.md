@@ -1,6 +1,6 @@
 # Table of contents
-1. [title 1](How-to-activate-your-phone)
-2. [sub-title 1](Four-steps-to-activating-your-phone)
+1. [How to activate your phone](How-to-activate-your-phone)
+2. [Four steps to activating your phone](Four-steps-to-activating-your-phone)
 
 
 
