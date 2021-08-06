@@ -1,6 +1,6 @@
 # Table of contents
-1. [title 1](Title-of-my-document)
-2. [sub-title 1](Sub-title)
+1. [title 1](How-to-activate-your-phone)
+2. [sub-title 1](Four-steps-to-activating-your-phone)
 
 
 
